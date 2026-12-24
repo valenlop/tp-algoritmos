@@ -30,14 +30,14 @@ int main(int argc, char *argv[]) {
 
     FILE *fondo = fopen("fondo.ppm", "rt");
     if(fondo == NULL){
-        fprintf(stderr, "La cago el fondo");
+        fprintf(stderr, "No se pudo abrir fondo.ppm");
         return 1;
     }
 
     imagen_t *im_fondo = imagen_leer_ppm(fondo);
     if(im_fondo == NULL){
         fclose(fondo);
-        fprintf(stderr, "im_fondo la cago");
+        fprintf(stderr, "No se pudo abrir fondo.ppm");
         return 1;
     }
 
