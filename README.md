@@ -31,14 +31,3 @@ make
 ```
 
 El juego se debe ejecutar desde la carpeta del repositorio, porque carga `fondo.ppm` y `sprites.bin` desde ahí.
-
-## Estructura
-
-| Archivos | Contenido |
-|---|---|
-| `main.c` | Bucle principal, eventos y dibujo en pantalla |
-| `juego.c` | Estado de la partida: puntaje, tiempo y piezas |
-| `tablero.c` | Colisiones, simulación de arena y eliminación de franjas |
-| `pieza.c` | Creación, movimiento y rotación de piezas |
-| `imagen.c`, `color.c` | Manejo de imágenes y colores |
-| `sprite.c`, `sprites.c` | Carga y búsqueda de sprites |
