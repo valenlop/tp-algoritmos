@@ -2,7 +2,7 @@
 
 Juego inspirado en Tetris en el que las piezas, al apoyarse, se comportan como arena. Desarrollado en C con SDL2 para la materia de Algoritmos (UBA).
 
-![Captura del juego](captura.png)
+![Captura del juego](vista_juego.png)
 
 ## Cómo se juega
 
